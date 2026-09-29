@@ -1,0 +1,9 @@
+Abdul Khadar D Jamadar | USN: 1BM24CS005 | 5F
+Initial rooms: {'A': 'Dirty', 'B': 'Dirty'}
+Initial vacuum location: A
+A: SUCK -> Clean
+MOVE A -> B
+B: SUCK -> Clean
+STOP: both rooms are clean
+Final rooms: {'A': 'Clean', 'B': 'Clean'}
+Final vacuum location: B

@@ -1,0 +1,11 @@
+Abdul Khadar D Jamadar | USN: 1BM24CS005 | 5F
+Minimax demonstration: computer X to move
+X | X | .
+O | O | .
+. | . | .
+Computer chooses square: 3
+X | X | X
+O | O | .
+. | . | .
+Winner: X
+Use --play for an interactive game.
