@@ -1,0 +1,15 @@
+Abdul Khadar D Jamadar | USN: 1BM24CS005 | 5F
+Heuristic: Manhattan distance; f(n) = g(n) + h(n)
+Optimal moves: 2
+Step 0:
+1 2 3
+4 _ 6
+7 5 8
+Step 1:
+1 2 3
+4 5 6
+7 _ 8
+Step 2:
+1 2 3
+4 5 6
+7 8 _
