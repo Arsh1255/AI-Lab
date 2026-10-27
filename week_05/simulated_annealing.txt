@@ -1,0 +1,13 @@
+Abdul Khadar D Jamadar | USN: 1BM24CS005 | 5F
+8-Queens | fixed seed: 5 | geometric cooling
+Initial state: [4, 5, 0, 7, 3, 0, 2, 1]
+Solution found | restart: 1 | steps: 6035
+Final state: [4, 6, 0, 2, 7, 5, 3, 1] | conflicts: 0
+. . Q . . . . .
+. . . . . . . Q
+. . . Q . . . .
+. . . . . . Q .
+Q . . . . . . .
+. . . . . Q . .
+. Q . . . . . .
+. . . . Q . . .
