@@ -1,0 +1,15 @@
+Abdul Khadar D Jamadar | USN: 1BM24CS005 | 5F
+KB = (A OR C) AND (B OR NOT C)
+Query alpha = A OR B
+A B C | A|C B|~C | KB | alpha
+---------------------------------
+0 0 0 |  0    1  |  0 |   0
+0 0 1 |  1    0  |  0 |   0
+0 1 0 |  0    1  |  0 |   1
+0 1 1 |  1    1  |  1 |   1
+1 0 0 |  1    1  |  1 |   1
+1 0 1 |  1    0  |  0 |   1
+1 1 0 |  1    1  |  1 |   1
+1 1 1 |  1    1  |  1 |   1
+KB entails alpha: True
+KB entails A: False
