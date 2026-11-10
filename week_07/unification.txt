@@ -1,0 +1,7 @@
+Abdul Khadar D Jamadar | USN: 1BM24CS005 | 5F
+Unify: ('f', '?x', ('g', '?y')) with ('f', 'B', ('g', 'A'))
+MGU: {'?x': 'B', '?y': 'A'}
+Unify: ('P', '?x', '?x') with ('P', 'A', 'B')
+FAILURE (not unifiable)
+Unify: ?x with ('f', '?x')
+FAILURE (not unifiable)
