@@ -1,0 +1,9 @@
+Abdul Khadar D Jamadar | USN: 1BM24CS005 | 5F
+Round 1:
+  Inferred: ('Hostile', 'A')
+  Inferred: ('Sells', 'Robert', 'T1', 'A')
+  Inferred: ('Weapon', 'T1')
+Round 2:
+  Inferred: ('Criminal', 'Robert')
+Query: ('Criminal', 'Robert') -> PROVED
+Query: ('Criminal', 'John') -> NOT PROVED
