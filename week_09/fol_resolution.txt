@@ -1,0 +1,10 @@
+Abdul Khadar D Jamadar | USN: 1BM24CS005 | 5F
+Query: Likes(John,Peanuts)
+Resolution starts with the negated query:
+0: ~Likes(John,Peanuts)
+1: ~Food(Peanuts)
+2: ~Eats(?x_12,Peanuts) OR Killed(?x_12)
+3: Killed(Anil)
+4: ~Alive(Anil)
+5: {} (EMPTY CLAUSE)
+KB entails Likes(John,Peanuts): True
