@@ -1,0 +1,12 @@
+Abdul Khadar D Jamadar | USN: 1BM24CS005 | 5F
+Leaf values: 10, 9, 14, 18, 5, 4, 50, 3
+Visit Root.1.1.1: 10
+Visit Root.1.1.2: 9
+Visit Root.1.2.1: 14
+PRUNE Root.1.2: alpha=14 >= beta=10
+Visit Root.2.1.1: 5
+Visit Root.2.1.2: 4
+PRUNE Root.2: alpha=10 >= beta=5
+Optimal root value: 10
+Chosen action: Branch 1
+Leaves visited: 5 / 8
