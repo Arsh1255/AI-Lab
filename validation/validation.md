@@ -1,0 +1,156 @@
+# Program validation
+
+150 checks passed. Command: `python validation/verify_programs.py`.
+
+The 11 scripts also executed successfully using Python 3.14.7.
+
+- PASS: Minimax selects immediate win
+- PASS: Minimax blocks immediate loss
+- PASS: Full terminal board has no move
+- PASS: Minimax cannot lose against any legal human play
+- PASS: Vacuum Dirty/Dirty from A
+- PASS: Vacuum Dirty/Dirty from B
+- PASS: Vacuum Dirty/Clean from A
+- PASS: Vacuum Dirty/Clean from B
+- PASS: Vacuum Clean/Dirty from A
+- PASS: Vacuum Clean/Dirty from B
+- PASS: Vacuum Clean/Clean from A
+- PASS: Vacuum Clean/Clean from B
+- PASS: DFS produces legal solution transitions
+- PASS: DFS rejects parity-unsolvable puzzle
+- PASS: DFS handles already solved puzzle
+- PASS: IDDFS produces legal solution transitions
+- PASS: IDDFS rejects parity-unsolvable puzzle
+- PASS: IDDFS handles already solved puzzle
+- PASS: A* produces legal solution transitions
+- PASS: A* rejects parity-unsolvable puzzle
+- PASS: A* handles already solved puzzle
+- PASS: IDDFS finds minimum demo depth
+- PASS: IDDFS respects search depth limit
+- PASS: A* finds optimal two-move demo
+- PASS: Manhattan distance is zero at goal
+- PASS: Hill climbing produces valid N-Queens solution
+- PASS: Hill climbing strictly reduces cost
+- PASS: Hill climbing reports a local optimum
+- PASS: Annealing seed 0 solves without attacks
+- PASS: Annealing seed 5 solves without attacks
+- PASS: Annealing seed 12 solves without attacks
+- PASS: Annealing handles exhausted attempt budget
+- PASS: Truth-table entailment matches scan
+- PASS: Truth-table detects non-entailment
+- PASS: Unification composes substitutions
+- PASS: Unification occurs check prevents recursive terms
+- PASS: Unification rejects mismatched predicates
+- PASS: Unification rejects repeated-variable conflict
+- PASS: Unification rejects different arities
+- PASS: Forward reasoning proves Robert is criminal
+- PASS: Forward reasoning does not invent John facts
+- PASS: Forward reasoning terminates at fixed point
+- PASS: FOL resolution derives empty clause for scanned KB
+- PASS: FOL resolution rejects unsupported predicate
+- PASS: FOL literal unification respects repeated variables
+- PASS: Alpha-beta root equals exhaustive minimax
+- PASS: Alpha-beta actually prunes leaves
+- PASS: Alpha-beta agrees on small tree (-1, -1, -1, -1)
+- PASS: Alpha-beta agrees on small tree (-1, -1, -1, 0)
+- PASS: Alpha-beta agrees on small tree (-1, -1, -1, 1)
+- PASS: Alpha-beta agrees on small tree (-1, -1, 0, -1)
+- PASS: Alpha-beta agrees on small tree (-1, -1, 0, 0)
+- PASS: Alpha-beta agrees on small tree (-1, -1, 0, 1)
+- PASS: Alpha-beta agrees on small tree (-1, -1, 1, -1)
+- PASS: Alpha-beta agrees on small tree (-1, -1, 1, 0)
+- PASS: Alpha-beta agrees on small tree (-1, -1, 1, 1)
+- PASS: Alpha-beta agrees on small tree (-1, 0, -1, -1)
+- PASS: Alpha-beta agrees on small tree (-1, 0, -1, 0)
+- PASS: Alpha-beta agrees on small tree (-1, 0, -1, 1)
+- PASS: Alpha-beta agrees on small tree (-1, 0, 0, -1)
+- PASS: Alpha-beta agrees on small tree (-1, 0, 0, 0)
+- PASS: Alpha-beta agrees on small tree (-1, 0, 0, 1)
+- PASS: Alpha-beta agrees on small tree (-1, 0, 1, -1)
+- PASS: Alpha-beta agrees on small tree (-1, 0, 1, 0)
+- PASS: Alpha-beta agrees on small tree (-1, 0, 1, 1)
+- PASS: Alpha-beta agrees on small tree (-1, 1, -1, -1)
+- PASS: Alpha-beta agrees on small tree (-1, 1, -1, 0)
+- PASS: Alpha-beta agrees on small tree (-1, 1, -1, 1)
+- PASS: Alpha-beta agrees on small tree (-1, 1, 0, -1)
+- PASS: Alpha-beta agrees on small tree (-1, 1, 0, 0)
+- PASS: Alpha-beta agrees on small tree (-1, 1, 0, 1)
+- PASS: Alpha-beta agrees on small tree (-1, 1, 1, -1)
+- PASS: Alpha-beta agrees on small tree (-1, 1, 1, 0)
+- PASS: Alpha-beta agrees on small tree (-1, 1, 1, 1)
+- PASS: Alpha-beta agrees on small tree (0, -1, -1, -1)
+- PASS: Alpha-beta agrees on small tree (0, -1, -1, 0)
+- PASS: Alpha-beta agrees on small tree (0, -1, -1, 1)
+- PASS: Alpha-beta agrees on small tree (0, -1, 0, -1)
+- PASS: Alpha-beta agrees on small tree (0, -1, 0, 0)
+- PASS: Alpha-beta agrees on small tree (0, -1, 0, 1)
+- PASS: Alpha-beta agrees on small tree (0, -1, 1, -1)
+- PASS: Alpha-beta agrees on small tree (0, -1, 1, 0)
+- PASS: Alpha-beta agrees on small tree (0, -1, 1, 1)
+- PASS: Alpha-beta agrees on small tree (0, 0, -1, -1)
+- PASS: Alpha-beta agrees on small tree (0, 0, -1, 0)
+- PASS: Alpha-beta agrees on small tree (0, 0, -1, 1)
+- PASS: Alpha-beta agrees on small tree (0, 0, 0, -1)
+- PASS: Alpha-beta agrees on small tree (0, 0, 0, 0)
+- PASS: Alpha-beta agrees on small tree (0, 0, 0, 1)
+- PASS: Alpha-beta agrees on small tree (0, 0, 1, -1)
+- PASS: Alpha-beta agrees on small tree (0, 0, 1, 0)
+- PASS: Alpha-beta agrees on small tree (0, 0, 1, 1)
+- PASS: Alpha-beta agrees on small tree (0, 1, -1, -1)
+- PASS: Alpha-beta agrees on small tree (0, 1, -1, 0)
+- PASS: Alpha-beta agrees on small tree (0, 1, -1, 1)
+- PASS: Alpha-beta agrees on small tree (0, 1, 0, -1)
+- PASS: Alpha-beta agrees on small tree (0, 1, 0, 0)
+- PASS: Alpha-beta agrees on small tree (0, 1, 0, 1)
+- PASS: Alpha-beta agrees on small tree (0, 1, 1, -1)
+- PASS: Alpha-beta agrees on small tree (0, 1, 1, 0)
+- PASS: Alpha-beta agrees on small tree (0, 1, 1, 1)
+- PASS: Alpha-beta agrees on small tree (1, -1, -1, -1)
+- PASS: Alpha-beta agrees on small tree (1, -1, -1, 0)
+- PASS: Alpha-beta agrees on small tree (1, -1, -1, 1)
+- PASS: Alpha-beta agrees on small tree (1, -1, 0, -1)
+- PASS: Alpha-beta agrees on small tree (1, -1, 0, 0)
+- PASS: Alpha-beta agrees on small tree (1, -1, 0, 1)
+- PASS: Alpha-beta agrees on small tree (1, -1, 1, -1)
+- PASS: Alpha-beta agrees on small tree (1, -1, 1, 0)
+- PASS: Alpha-beta agrees on small tree (1, -1, 1, 1)
+- PASS: Alpha-beta agrees on small tree (1, 0, -1, -1)
+- PASS: Alpha-beta agrees on small tree (1, 0, -1, 0)
+- PASS: Alpha-beta agrees on small tree (1, 0, -1, 1)
+- PASS: Alpha-beta agrees on small tree (1, 0, 0, -1)
+- PASS: Alpha-beta agrees on small tree (1, 0, 0, 0)
+- PASS: Alpha-beta agrees on small tree (1, 0, 0, 1)
+- PASS: Alpha-beta agrees on small tree (1, 0, 1, -1)
+- PASS: Alpha-beta agrees on small tree (1, 0, 1, 0)
+- PASS: Alpha-beta agrees on small tree (1, 0, 1, 1)
+- PASS: Alpha-beta agrees on small tree (1, 1, -1, -1)
+- PASS: Alpha-beta agrees on small tree (1, 1, -1, 0)
+- PASS: Alpha-beta agrees on small tree (1, 1, -1, 1)
+- PASS: Alpha-beta agrees on small tree (1, 1, 0, -1)
+- PASS: Alpha-beta agrees on small tree (1, 1, 0, 0)
+- PASS: Alpha-beta agrees on small tree (1, 1, 0, 1)
+- PASS: Alpha-beta agrees on small tree (1, 1, 1, -1)
+- PASS: Alpha-beta agrees on small tree (1, 1, 1, 0)
+- PASS: Alpha-beta agrees on small tree (1, 1, 1, 1)
+- PASS: Program 1 stdout matches saved output
+- PASS: Program 1 output includes USN
+- PASS: Program 2 stdout matches saved output
+- PASS: Program 2 output includes USN
+- PASS: Program 3 stdout matches saved output
+- PASS: Program 3 output includes USN
+- PASS: Program 4 stdout matches saved output
+- PASS: Program 4 output includes USN
+- PASS: Program 5 stdout matches saved output
+- PASS: Program 5 output includes USN
+- PASS: Program 6 stdout matches saved output
+- PASS: Program 6 output includes USN
+- PASS: Program 7 stdout matches saved output
+- PASS: Program 7 output includes USN
+- PASS: Program 8 stdout matches saved output
+- PASS: Program 8 output includes USN
+- PASS: Program 9 stdout matches saved output
+- PASS: Program 9 output includes USN
+- PASS: Program 10 stdout matches saved output
+- PASS: Program 10 output includes USN
+- PASS: Program 11 stdout matches saved output
+- PASS: Program 11 output includes USN
